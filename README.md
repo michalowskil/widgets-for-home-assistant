@@ -1,4 +1,4 @@
-# Widgets for Home Assistant
+211490# Widgets for Home Assistant
 
 Build custom **widgets** for Amazfit / Zepp OS that call Home Assistant services. Edit layouts on the phone; run actions on the watch.
 
